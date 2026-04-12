@@ -18,3 +18,9 @@ jobs:
         run: |
           npm install remark-cli remark-preset-lint-consistent
           npx remark . --use remark-preset-lint-consistent --frail
+
+      - name: Upload test report
+        uses: actions/upload-artifact@v4
+        with:
+          name: markdown-report
+          path: .
